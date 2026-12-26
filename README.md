@@ -82,7 +82,3 @@ Turn off **Start with Windows**, choose **Exit**, then delete the folder. Saved 
 ## 🙏 Credits
 
 Windows version **made by Tanim**.
-
-## 📄 License
-
-MIT. See [`license.txt`](license.txt).
