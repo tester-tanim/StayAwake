@@ -83,8 +83,6 @@ Turn off **Start with Windows**, choose **Exit**, then delete the folder. Saved 
 
 Windows version **made by Tanim**.
 
-Based on [Caffeine for Android](https://github.com/MrSIHAB/caffeine) by **Shoaib Hossain** ([@MrSIHAB](https://github.com/MrSIHAB)).
-
 ## 📄 License
 
 MIT. See [`license.txt`](license.txt).
